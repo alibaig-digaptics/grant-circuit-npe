@@ -24,3 +24,5 @@ Source art has a white wordmark and white detail lines inside the teal emblem, w
 
 - Cards: `rounded-2xl`, light border, teal left rail for grant context
 - Footer links: same teal as submit
+## 2026-12 rebrand
+Palette now from the Grant Circuit GC logo: navy `#0F2A42` (foreground, hue 255) and teal `#007577` (primary, brand-teal). `logo-on-light.png` is the new logo; `logo.png` is a white-navy variant for dark mode.
